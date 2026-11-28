@@ -1,0 +1,55 @@
+Steam账号助手 · 专有许可协议
+Steam Account Manager — Proprietary License
+================================================
+
+Copyright © 2025-2026 POVswim. All rights reserved.
+原始项目 Copyright © My-1050Vis (https://github.com/My-1050Vis/Steam-Account-Manager)
+
+一、授权范围
+
+1. 允许个人下载、安装、运行本软件，用于管理本人拥有或已获授权的账号。
+2. 允许出于学习目的阅读本仓库公开的源码与文档。
+3. 允许在保留完整署名（NOTICE.md 与「关于」页面）的前提下，转载本仓库链接与原始发布文件。
+
+二、限制
+
+1. 未经书面许可，不得将本软件或其衍生作品用于任何商业用途，包括但不限于销售、
+   租赁、捆绑销售、付费下载、付费代挂、作为付费服务的一部分提供。
+2. 不得移除、遮蔽或篡改本软件中的作者署名、版权声明与 NOTICE.md。
+3. 不得将本软件整体或实质性部分闭源后再分发。
+4. 不得以原作者名义发布修改版本，或暗示修改版本由原作者认可。
+5. 不得将本软件用于违反 Steam 订阅协议、侵犯他人账号或违反所在地法律的行为。
+
+三、二次创作
+
+基于本仓库进行修改并分发，须同时满足：
+
+- 保留 NOTICE.md 全文；
+- 在显著位置标注「已修改」及修改者身份；
+- 保留原始项目与本版本作者的双重署名；
+- 修改版本同样受本协议约束，不得改为更宽松的许可。
+
+四、无担保
+
+本软件按「现状」提供，不附带任何明示或暗示的担保，包括但不限于适销性、
+特定用途适用性与不侵权担保。作者不对使用或无法使用本软件造成的任何直接、
+间接、偶然或后果性损失承担责任。
+
+五、协议终止
+
+违反上述任一条款，本协议授予的全部权利立即终止，使用者须停止使用并删除全部副本。
+
+------------------------------------------------
+
+English Summary
+
+Permission is granted to download, install and run this software for personal use,
+and to read the published source for learning purposes. Redistribution of links and
+unmodified release files is allowed only with full attribution preserved.
+
+Commercial use, removal of attribution, redistribution of a closed-source derivative,
+or use in violation of the Steam Subscriber Agreement is prohibited.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF
+THE SOFTWARE.
