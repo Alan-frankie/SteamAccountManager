@@ -1,0 +1,21 @@
+# 默认按文本处理，交给 git 自动判断换行
+* text=auto
+
+# 源码与文档统一 LF，避免跨平台 diff 噪音
+*.cs      text eol=lf diff=csharp
+*.xaml    text eol=lf
+*.csproj  text eol=lf
+*.props   text eol=lf
+*.sln     text eol=crlf
+*.json    text eol=lf
+*.md      text eol=lf
+
+# 二进制资源
+*.ico     binary
+*.png     binary
+*.jpg     binary
+*.exe     binary
+*.dll     binary
+
+# 发布产物不计入语言统计
+*.exe     linguist-vendored

@@ -1,0 +1,72 @@
+# 构建产物
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.ilk
+*.iobj
+*.nupkg
+artifacts/
+publish/
+dist/
+out/
+AppPackages/
+BundleArtifacts/
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+
+# 可执行文件走 Release 发布，不进版本库（单文件 exe 体积过大）
+*.exe
+*.dll
+!src/**/Assets/*
+
+# 本地运行时配置
+config.json
+Theme.config
+Account.config
+账号信息.json
+accounts_store.json
+steamid_map.json
+cooling_presets.json
+preset_prestore.json
+
+# 本地数据目录
+账号/
+配置/
+参数/
+backups/
+*.bak
+*.tmp
+*.lock
+*.log
+
+# 密钥与证照
+*.dpapi
+*.dpapi.json
+crypto_password_dpapi*
+dpapi-data/
+.secrets/
+secrets/
+*.pfx
+*.p12
+*.pem
+*.cer
+*.crt
+*.key
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE 与诊断
+__pycache__/
+.pytest_cache/
+*.dump
+*.dmp
+TestResults/
+.vscode/
+.idea/
