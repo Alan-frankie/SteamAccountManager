@@ -18,6 +18,8 @@ namespace SteamAccountManager.WinUI.Contracts;
 /// <item>校验结果缓存在受管数据目录，只用于加速与宽限判断，不作为可信来源：
 /// 每次成功联网都会重写缓存，缓存被篡改最多影响宽限窗口。</item>
 /// <item>授权信息与账号数据分开存放，两者互不依赖——授权失效不应导致账号数据不可读。</item>
+/// <item>判定不依赖单一标志位：到期时间、卡密、机器码三者互相校验，任一被改动即失配，
+/// 不存在「改一个布尔值就放行」的单点。</item>
 /// </list>
 /// </remarks>
 public interface ILicenseService
