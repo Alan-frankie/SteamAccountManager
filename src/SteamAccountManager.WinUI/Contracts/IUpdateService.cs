@@ -21,6 +21,8 @@ namespace SteamAccountManager.WinUI.Contracts;
 /// <item>发布源可配镜像前缀，官方接口不通时回退到镜像；镜像只换域名，路径与语义保持一致。</item>
 /// <item>与授权模块完全隔离：更新流程不读也不写授权文件，避免「更新一次掉一次授权」。</item>
 /// <item>只接受 <c>.exe</c> 资产，且只取第一个，避免误把校验文件或压缩包当程序下载。</item>
+/// <item>检查结果缓存要区分正负：「没有新版本」会随发版迅速过期，只能短缓存；
+/// 「有新版本」不会变假，可以长缓存，顺带减少接口请求。</item>
 /// </list>
 /// </remarks>
 public interface IUpdateService
