@@ -3,11 +3,11 @@
 > Steam 多账号的批量管理、资料查询、快速登录与回放归档工具。WinUI 3 桌面应用。
 
 <p>
-  <img alt="version" src="https://img.shields.io/badge/version-12.2.5-2f6feb?style=flat-square">
+  <img alt="version" src="https://img.shields.io/badge/version-12.3.5-2f6feb?style=flat-square">
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4?style=flat-square">
   <img alt=".NET" src="https://img.shields.io/badge/.NET-10-512bd4?style=flat-square">
   <img alt="UI" src="https://img.shields.io/badge/UI-WinUI%203-0f6cbd?style=flat-square">
-  <img alt="license" src="https://img.shields.io/badge/license-Proprietary-c0392b?style=flat-square">
+  <img alt="license" src="https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square">
 </p>
 
 本仓库是 **架构骨架与设计文档**，只公开数据契约、通用基建与模块设计思路，不包含业务实现。
@@ -137,18 +137,18 @@ dotnet publish src/SteamAccountManager.WinUI/SteamAccountManager.WinUI.csproj \
 
 ---
 
-## 署名与二创声明
+## 版权与授权
 
-本项目是**二次开发版本**，并非原创。
+本项目由 **POVswim**（alanfrankie）独立设计、独立开发，著作权归作者所有。
 
-| 角色 | 署名 |
-| :-- | :-- |
-| 原始项目 | **My-1050Vis** — [Steam-Account-Manager](https://github.com/My-1050Vis/Steam-Account-Manager) |
-| 改版与制作 | **POVswim**（alanfrankie）— [作者主页](https://link3.cc/povswim) |
+采用 **GNU AGPL-3.0** 协议：可以使用、修改、分发，甚至商业使用，
+但**修改后的衍生作品必须以同样协议开源，并保留作者署名**。
+基于本项目提供网络服务同样适用（AGPL 第 13 条），不允许借"改成在线服务"绕过开源义务。
 
-完整声明、授权范围与第三方组件说明见 [`NOTICE.md`](NOTICE.md)。
+需要闭源商用授权请联系作者。完整条款见 [`LICENSE`](LICENSE)，权属与第三方组件说明见 [`NOTICE.md`](NOTICE.md)。
 
 ---
+
 
 ## 免责声明
 
