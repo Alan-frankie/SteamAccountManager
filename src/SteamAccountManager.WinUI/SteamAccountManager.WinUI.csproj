@@ -32,10 +32,10 @@
     <NoWarn>$(NoWarn);CS1591;CS0618;CS8632;CS0108;CS0114;CS0162;CS0168;CS0219;CS0414;CS0649;CS1998;CS4014;CS8981</NoWarn>
 
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
-    <Version>12.3.3.0</Version>
-    <AssemblyVersion>12.3.3.0</AssemblyVersion>
-    <FileVersion>12.3.3.0</FileVersion>
-    <InformationalVersion>12.3.3-skeleton</InformationalVersion>
+    <Version>12.3.4.0</Version>
+    <AssemblyVersion>12.3.4.0</AssemblyVersion>
+    <FileVersion>12.3.4.0</FileVersion>
+    <InformationalVersion>12.3.4-skeleton</InformationalVersion>
     <Company>POVswim</Company>
     <Authors>POVswim</Authors>
     <Product>Steam账号助手</Product>
