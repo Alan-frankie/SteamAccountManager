@@ -7,7 +7,7 @@
   <img alt="platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4?style=flat-square">
   <img alt=".NET" src="https://img.shields.io/badge/.NET-10-512bd4?style=flat-square">
   <img alt="UI" src="https://img.shields.io/badge/UI-WinUI%203-0f6cbd?style=flat-square">
-  <img alt="license" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-c0392b?style=flat-square">
+  <img alt="license" src="https://img.shields.io/badge/license-PolyForm%20Strict%201.0.0-c0392b?style=flat-square">
 </p>
 
 本仓库是 **架构骨架与设计文档**，只公开数据契约、通用基建与模块设计思路，不包含业务实现。
@@ -141,15 +141,16 @@ dotnet publish src/SteamAccountManager.WinUI/SteamAccountManager.WinUI.csproj \
 
 本项目由 **POVswim**（alanfrankie）独立设计、独立开发，著作权归作者所有。
 
-采用 **PolyForm Noncommercial 1.0.0** 协议：源码公开，但**仅授权非商业使用**。
+采用 **PolyForm Strict 1.0.0** 协议：源码公开，**仅授权非商业使用，不授权修改与分发**。
 
 | 行为 | 是否允许 |
 | :-- | :-- |
-| 个人使用、学习研究、非商业自改 | ✅ 自由 |
+| 个人非商业使用、学习、测试 | ✅ 允许 |
+| 修改源码 | ❌ 不授权 |
+| 分发、转载、镜像 | ❌ 不授权 |
 | 商业使用、付费分发、集成进付费产品 | ❌ 需作者书面授权 |
-| 移除版权声明后分发 | ❌ 禁止 |
 
-公开源码是为了可审计、可学习，**不等于放弃商业权利**。需要商业授权请联系作者。
+公开源码是为了可审计、可了解实现，**不构成对修改或再分发的授权**。需要商业授权请联系作者。
 完整条款见 [`LICENSE`](LICENSE)，权属、逆向条款与第三方组件说明见 [`NOTICE.md`](NOTICE.md)。
 
 ---

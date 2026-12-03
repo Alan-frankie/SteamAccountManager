@@ -5,18 +5,19 @@ Copyright (C) 2026 POVswim (Alan-frankie). All rights reserved.
 
 授权范围
 --------
-1. 任何人可出于**非商业目的**使用、复制、修改本软件，条款见下方 PolyForm Noncommercial 1.0.0 全文。
-2. **商业使用需另行取得作者书面授权**，包括但不限于：销售、出租、收费分发、
-   作为付费产品或付费服务的一部分、或用于以获取商业利益为目的的产品中。
-3. 任何分发都必须完整保留本版权声明与许可条款，不得移除或篡改作者署名。
+1. 任何个人或组织可出于**非商业目的使用**本软件，包括个人学习、研究、测试、业余项目，
+   以及慈善、教育、公共研究、公共安全、环保、政府机构的使用。条款见下方 PolyForm Strict 1.0.0 全文。
+2. 本协议**不授权修改源码**，也**不授权分发**（含转载、镜像、二次发布）。
+3. **商业使用需另行取得作者书面授权**，包括销售、付费分发、作为付费产品或付费服务的一部分。
+4. 允许范围内的使用须保留本版权声明，不得移除或篡改作者署名。
 
 商业授权与咨询：https://link3.cc/povswim
 
 ------------------------------------------------------------------------
 
-# PolyForm Noncommercial License 1.0.0
+# Polyform Strict License 1.0.0
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+<https://polyformproject.org/licenses/strict/1.0.0>
 
 ## Acceptance
 
@@ -26,38 +27,11 @@ your licenses.
 
 ## Copyright License
 
-The licensor grants you a copyright license for the
-software to do everything you might do with the software
-that would otherwise infringe the licensor's copyright
-in it for any permitted purpose.  However, you may
-only distribute the software according to [Distribution
-License](#distribution-license) and make changes or new works
-based on the software according to [Changes and New Works
-License](#changes-and-new-works-license).
-
-## Distribution License
-
-The licensor grants you an additional copyright license
-to distribute copies of the software.  Your license
-to distribute covers distributing the software with
-changes and new works permitted by [Changes and New Works
-License](#changes-and-new-works-license).
-
-## Notices
-
-You must ensure that anyone who gets a copy of any part of
-the software from you also gets a copy of these terms or the
-URL for them above, as well as copies of any plain-text lines
-beginning with `Required Notice:` that the licensor provided
-with the software.  For example:
-
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
-
-## Changes and New Works License
-
-The licensor grants you an additional copyright license to
-make changes and new works based on the software for any
-permitted purpose.
+The licensor grants you a copyright license for the software
+to do everything you might do with the software that would
+otherwise infringe the licensor's copyright in it for any
+permitted purpose, other than distributing the software or
+making changes or new works based on the software.
 
 ## Patent License
 
