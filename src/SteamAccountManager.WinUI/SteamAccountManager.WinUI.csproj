@@ -45,7 +45,7 @@
     <NeutralLanguage>zh-CN</NeutralLanguage>
     <RepositoryUrl>https://github.com/Alan-frankie/SteamAccountManager.git</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageLicenseExpression>LicenseRef-PolyForm-Noncommercial-1.0.0</PackageLicenseExpression>
+    <PackageLicenseExpression>LicenseRef-PolyForm-Strict-1.0.0</PackageLicenseExpression>
   </PropertyGroup>
 
   <!-- 发布配置：单文件 + 部分裁剪。WinUI 不支持全量裁剪（XAML 运行时反射会丢类型）。 -->
