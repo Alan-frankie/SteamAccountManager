@@ -139,7 +139,7 @@ dotnet publish src/SteamAccountManager.WinUI/SteamAccountManager.WinUI.csproj \
 
 ## 版权与授权
 
-本项目由 **POVswim**（alanfrankie）独立设计、独立开发，著作权归作者所有。
+本项目由 **POVswim**（alanfrankie）与 **[My-1050Vis](https://github.com/My-1050Vis)** 共同设计、共同开发，著作权归全体作者所有。
 
 采用 **PolyForm Strict 1.0.0** 协议：源码公开，**仅授权非商业使用，不授权修改与分发**。
 
