@@ -19,7 +19,7 @@
 
 | 版本 | 文件 | 说明 |
 | :-- | :-- | :-- |
-| **v12.13.38** | `SteamAccountManager-v12.13.38-POVswim.exe` | Windows x64 单文件，免安装，双击即用（235.9 MB） |
+| **v12.13.39** | `SteamAccountManager-v12.13.39-POVswim.exe` | Windows x64 单文件，免安装，双击即用（409.2 MB） |
 
 **下载地址** → [Releases 页面](https://github.com/Alan-frankie/SteamAccountManager/releases/latest)
 
